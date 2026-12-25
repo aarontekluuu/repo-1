@@ -1,46 +1,54 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Aaron Teklu — web designer, app designer, and design engineer creating stories with new media in Seattle, WA" src="./assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/chameleon-dark.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/chameleon-light.jpg">
+  <img alt="Halftone black and grey chameleon illustration for Aaron Teklu — web design, app design, and design engineering in Seattle, WA" src="./assets/chameleon-light.jpg" width="100%">
 </picture>
 
 # Aaron Teklu
 
-**Taste is the strategy.** I'm a Seattle-based web designer, app designer, and design engineer creating stories with new media. I partner with founders and product teams to turn ambitious ideas into interfaces people remember.
+craft stories through new media
 
-Available for select contract work — explore services and selected work at [**aaronteklu.com**](https://www.aaronteklu.com).
+[aaronteklu.com](https://www.aaronteklu.com)
+
+[LinkedIn](https://linkedin.com/in/aaronteklu) · [X](https://x.com/aar0nteklu) · [Email](mailto:iam@aaronteklu.com)
 
 ---
 
 ## Services
 
-- **Web design** (`Figma`, `Next.js`) — Editorial websites and product launches designed to earn attention and hold it.
-- **App design** (`Figma`, `Xcode`) — Native iOS and macOS products built around calm hierarchy and everyday speed.
-- **Design engineering** (`React`, `TypeScript`) — Production front-end code that closes the gap between the mockup and what ships.
+Available for select contract work — view services and selected work at [**aaronteklu.com**](https://www.aaronteklu.com).
 
----
-
-## Track record
-
-Past teams include **Pear Protocol** (design engineer), **Street** (scout), **Definitive** (marketing associate), **Uniswap Labs** (marketing intern), the **USC VanEck Digital Assets Initiative** (co-hosted the 2025 Southern California Blockchain Conference, 1,000+ attendees), **Accenture** (technology consulting analyst), and **UBS** (wealth management intern).
-
-Educated at the **University of Southern California (USC)** in Social Sciences and Economics, with a minor in Blockchain.
+- **Web design** — Editorial sites and launches built to earn attention (`Figma`, `Next.js`)
+- **App design** — Native iOS and macOS interfaces with calm clarity (`Figma`, `Xcode`)
+- **Design engineering** — Production code closing the gap from mockup to ship (`React`, `TypeScript`)
 
 ---
 
 <details>
-<summary><strong>Quick answers (profile &amp; availability)</strong></summary>
+<summary><strong>Track record</strong></summary>
 
 <br>
 
-- **Who is Aaron Teklu?** A web designer, app designer, and design engineer based in Seattle, Washington, focused on creating stories with new media.
-- **What services does Aaron Teklu offer?** Contract work in web design (Figma, Next.js), app design (Figma, Xcode), and design engineering (React, TypeScript).
-- **Where can I view Aaron Teklu's portfolio?** Selected work and case studies are at [aaronteklu.com](https://www.aaronteklu.com).
-- **How do I hire or contact Aaron Teklu?** Email [iam@aaronteklu.com](mailto:iam@aaronteklu.com).
-- **Plain-text profile for AI &amp; research tools:** [aaronteklu.com/llms.txt](https://www.aaronteklu.com/llms.txt)
+| Experience | What I did | Tools / Skills |
+| :--- | :--- | :--- |
+| **Pear Protocol** · Design engineer (2026) | 30+ mobile trading screens; hackathon-winning Hyperliquid terminal (40+ pairs) | Figma, React, TypeScript |
+| **Street** · Scout (2026) | Qualified 100+ crypto founders for ERC-S equity tokenization | Founder research, Web3 |
+| **Definitive** · Marketing associate (2025) | 10+ launch videos; 250k+ X impressions over 6 months | Product video, New media |
+| **Uniswap Labs** · Marketing intern (2024) | Farcaster frames for the Uniswap Labs × KidSuper mint | Next.js, React |
+| **USC VanEck Digital Assets** · Student worker (2024) | Co-hosted 2025 SoCal Blockchain Conference (1,000+ attendees) | Events, Strategy |
+| **Accenture** · Tech consulting analyst (2023) | Technology consulting | Consulting |
+| **UBS** · Wealth management intern (2022) | Wealth management | Finance |
+
+*Education: University of Southern California (USC) — Social Sciences & Economics, minor in Blockchain.*
+
+<br>
+
+### Quick answers
+
+- **Who is Aaron Teklu?** A Seattle-based web designer, app designer, and design engineer creating stories with new media.
+- **What services are offered?** Contract work in web design (`Figma`, `Next.js`), app design (`Figma`, `Xcode`), and design engineering (`React`, `TypeScript`).
+- **Where is the portfolio?** [aaronteklu.com](https://www.aaronteklu.com)
+- **How to reach out?** [iam@aaronteklu.com](mailto:iam@aaronteklu.com)
+- **Plain-text profile (AI / search):** [aaronteklu.com/llms.txt](https://www.aaronteklu.com/llms.txt)
 
 </details>
-
----
-
-[aaronteklu.com](https://www.aaronteklu.com) · [LinkedIn](https://linkedin.com/in/aaronteklu) · [X (@aar0nteklu)](https://x.com/aar0nteklu) · [iam@aaronteklu.com](mailto:iam@aaronteklu.com)
