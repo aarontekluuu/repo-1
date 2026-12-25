@@ -8,9 +8,7 @@
 
 craft stories through new media
 
-[aaronteklu.com](https://www.aaronteklu.com)
-
-[LinkedIn](https://linkedin.com/in/aaronteklu) · [X](https://x.com/aar0nteklu) · [Email](mailto:iam@aaronteklu.com)
+[aaronteklu.com] · (https://www.aaronteklu.com) [LinkedIn](https://linkedin.com/in/aaronteklu) · [X](https://x.com/aar0nteklu) · [Email](mailto:iam@aaronteklu.com)
 
 ---
 
