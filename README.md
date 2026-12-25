@@ -6,20 +6,13 @@
 
 <br>
 
-I work across web design, app design, and design engineering in Seattle. Previously with Pear Protocol, Street, Definitive, Uniswap Labs, the USC VanEck Digital Assets Initiative, Accenture, and UBS.
-
-**focus** · `figma` · `next.js` · `react` · `typescript` · `swift / xcode`
+creating stories with new media
 
 ---
 
 ### selected work
 
-| project | what it is | stack | visibility |
-| :--- | :--- | :--- | :--- |
-| [**portfolio**](https://github.com/aarontekluuu/personal-portfolio) | personal portfolio archive ([live site](https://www.aaronteklu.com)) | HTML, CSS, JavaScript | public |
-| **pos** | quiet, local-first native macOS personal operating system for todo, health, journal, and finance | Swift, SwiftUI, GRDB | private |
-| **undersand** | calm, offline desert exploration game for fifth-grade SAT10 practice | HTML5, JavaScript, Python | private |
-| **ecom** | operations app, storefront templates, and creative workflow for budget home storage | Swift, Liquid, TypeScript | private |
+| [**portfolio**] (https://www.aaronteklu.com)) |
 
 ---
 
