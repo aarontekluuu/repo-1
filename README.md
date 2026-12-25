@@ -14,11 +14,12 @@ I work across web design, app design, and design engineering in Seattle. Previou
 
 ### selected work
 
-| project | what it is | stack |
-| :--- | :--- | :--- |
-| [**pos**](https://github.com/aarontekluuu/pos) | quiet, local-first native macOS personal operating system for todo, health, journal, and finance | Swift, SwiftUI, GRDB |
-| [**undersand**](https://github.com/aarontekluuu/sat10) | calm, offline desert exploration game for fifth-grade SAT10 practice | HTML5, JavaScript, Python |
-| [**ecom**](https://github.com/aarontekluuu/ecom) | operations app, storefront templates, and creative workflow for budget home storage | Swift, Liquid, TypeScript |
+| project | what it is | stack | visibility |
+| :--- | :--- | :--- | :--- |
+| [**portfolio**](https://github.com/aarontekluuu/personal-portfolio) | personal portfolio archive ([live site](https://www.aaronteklu.com)) | HTML, CSS, JavaScript | public |
+| **pos** | quiet, local-first native macOS personal operating system for todo, health, journal, and finance | Swift, SwiftUI, GRDB | private |
+| **undersand** | calm, offline desert exploration game for fifth-grade SAT10 practice | HTML5, JavaScript, Python | private |
+| **ecom** | operations app, storefront templates, and creative workflow for budget home storage | Swift, Liquid, TypeScript | private |
 
 ---
 
